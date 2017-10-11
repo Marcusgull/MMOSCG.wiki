@@ -7,4 +7,3 @@ Og denne: [Basic Branching and Merging](http://git-scm.com/book/en/v2/Git-Branch
 # Sketch
 
 ![Sketch av designet...](https://imgur.com/a/ZCgoW)
-<blockquote class="imgur-embed-pub" lang="en" data-id="a/ZCgoW"><a href="//imgur.com/ZCgoW"></a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
