@@ -6,4 +6,4 @@ Og denne: [Basic Branching and Merging](http://git-scm.com/book/en/v2/Git-Branch
 
 # Sketch
 
-![Sketch av designet...](https://imgur.com/a/ZCgoW)
+[Design bilde](https://imgur.com/a/ZCgoW)
